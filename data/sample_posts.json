@@ -1,0 +1,52 @@
+[
+  {
+    "source": "public_forum_security",
+    "title": "General cyber hygiene tips",
+    "content": "Use MFA and rotate passwords regularly."
+  },
+  {
+    "source": "paste_leak_watch",
+    "title": "Fresh NPCI credential dump",
+    "content": "admin@bank.in:Pass@123 and token=ABCD1234EFGH5678 found in dump. selling access"
+  },
+  {
+    "source": "reddit_cyberintel",
+    "title": "Discussion on targeting IRCTC infra",
+    "content": "possible exploit chain on irctc portal, attack plan shared soon"
+  },
+  {
+    "source": "forum_india_cyber",
+    "title": "RBI payment gateway misconfig discussion",
+    "content": "rbi linked payment gateway issue may expose credentials if admin panel is open"
+  },
+  {
+    "source": "paste_archive",
+    "title": "UIDAI dataset mention",
+    "content": "alleged aadhaar records with api_key=QWERTYUIOPASDFGHZXCV123456 shared by actor"
+  },
+  {
+    "source": "public_tech_blog",
+    "title": "How to secure BSNL routers",
+    "content": "Educational post on patching and secure defaults, no attack activity"
+  },
+  {
+    "source": "threat_board",
+    "title": "ISRO endpoint recon talk",
+    "content": "members discussing recon and exploit feasibility against isro endpoint"
+  },
+  {
+    "source": "intel_forum",
+    "title": "Power Grid phishing campaign chatter",
+    "content": "phishing campaign targeting power grid employees with credential harvest links"
+  },
+  {
+    "source": "chat_export_leak",
+    "title": "Airtel internal portal access sale",
+    "content": "selling access to telecom admin panel, includes secret=REDACTED_TEST_SECRET_TOKEN"
+  },
+  {
+    "source": "research_forum",
+    "title": "NTPC cybersecurity policy update",
+    "content": "policy review and defensive recommendations"
+  }
+]
